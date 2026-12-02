@@ -32,3 +32,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 02/12/2026, 21h : A260IMA, six illustrations dessinées des chantiers BEEPOZ (IL01 à IL06) ajoutées : livret de formation 39 pages (4.2 Mo), livret du site 67 pages (9.2 Mo), empreintes recalculées.
 
 02/12/2026, 21h20 : A260IMA, illustrations IL01 à IL06 retirées à la demande ; retour aux livrets avec schémas BEEPOZ (formation 38 pages, site 65 pages, empreintes de 20h40).
+
+02/12/2026, 21h30 : A260IMA, contrôle red team : registre, carte et fichiers concordants (38 et 65 pages, empreintes vérifiées), aucun nom interdit dans les livrets.
