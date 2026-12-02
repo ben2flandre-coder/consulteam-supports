@@ -24,3 +24,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 19/11/2026 (soir, suite) : A260H4A : livret du site ajouté (55 pages, 3,9 Mo : accueil, parcours, secours, glossaire, galerie, retours d’expérience, ressources, crédits) ; la fiche de session propose maintenant site apprenant, livret du site et livret de formation. Registre CSV mis à jour.
 
 02/12/2026 : A260IMA (recyclage BR BC, 10-11/12/2026) ajoutée : livret de formation apprenant (36 pages, 3.5 Mo, annexes « Accident : que faire ? » et « Mon parcours », pagination n / N) et livret du site (60 pages, 7.8 Mo). Registre CSV et empreintes SHA-256 ajoutés.
+
+02/12/2026, 19h30 : A260IMA mise à jour, cours orienté sur l’activité BEEPOZ (séquence 7 « Sur vos chantiers BEEPOZ » : rénovation, borne de recharge, domotique, photovoltaïque) : livret de formation 37 pages, livret du site 61 pages, empreintes du registre recalculées.
