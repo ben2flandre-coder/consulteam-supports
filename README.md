@@ -28,3 +28,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 02/12/2026, 19h30 : A260IMA mise à jour, cours orienté sur l’activité BEEPOZ (séquence 7 « Sur vos chantiers BEEPOZ » : rénovation, borne de recharge, domotique, photovoltaïque) : livret de formation 37 pages, livret du site 61 pages, empreintes du registre recalculées.
 
 02/12/2026, 20h40 : A260IMA, six schémas BEEPOZ (BZ01 à BZ06) ajoutés : livret de formation 38 pages, livret du site 65 pages, empreintes recalculées.
+
+02/12/2026, 21h : A260IMA, six illustrations dessinées des chantiers BEEPOZ (IL01 à IL06) ajoutées : livret de formation 39 pages (4.2 Mo), livret du site 67 pages (9.2 Mo), empreintes recalculées.
