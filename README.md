@@ -38,3 +38,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 04/12/2026 : A260IVA (7/12/2026) et A260IWA (8/12/2026), travail en hauteur · port du harnais (SECU37) chez Grand Large Yachting, ajoutées : site apprenant et livret de formation apprenant (34 pages, 1.7 Mo, module « chantier nautique »). Pas de livret du site. Registre CSV et empreintes SHA-256 ajoutés. Les polices du PDF sont des polices de remplacement (Liberation).
 
 04/12/2026 : A260IVA et A260IWA : livrets de formation (34 p.) et livrets du site (92 p.) régénérés avec les nouveaux visuels nautiques ; transferts via outils/transferts.sh.
+
+04/12/2026 : A260IVA et A260IWA : repères réglementaires par situation (Code du travail, articles vérifiés le 04/12/2026) ajoutés ; livret du site 93 p.
