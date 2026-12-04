@@ -40,3 +40,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 04/12/2026 : A260IVA et A260IWA : livrets de formation (34 p.) et livrets du site (92 p.) régénérés avec les nouveaux visuels nautiques ; transferts via outils/transferts.sh.
 
 04/12/2026 : A260IVA et A260IWA : repères réglementaires par situation (Code du travail, articles vérifiés le 04/12/2026) ajoutés ; livret du site 93 p.
+
+04/12/2026 : A260IVA et A260IWA : méthode d'examen d'adéquation (INRS ED 6195) et références FIN ajoutées ; livret du site 94 p.
