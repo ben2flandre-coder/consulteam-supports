@@ -42,3 +42,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 04/12/2026 : A260IVA et A260IWA : repères réglementaires par situation (Code du travail, articles vérifiés le 04/12/2026) ajoutés ; livret du site 93 p.
 
 04/12/2026 : A260IVA et A260IWA : méthode d'examen d'adéquation (INRS ED 6195) et références FIN ajoutées ; livret du site 94 p.
+
+04/12/2026 : A260IVA et A260IWA : 11 cas nautiques (cinq inspirés des activités publiques du chantier), livret apprenant 35 p., livret du site mis à jour.
