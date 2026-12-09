@@ -44,3 +44,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 04/12/2026 : A260IVA et A260IWA : méthode d'examen d'adéquation (INRS ED 6195) et références FIN ajoutées ; livret du site 94 p.
 
 04/12/2026 : A260IVA et A260IWA : 11 cas nautiques (cinq inspirés des activités publiques du chantier), livret apprenant 35 p., livret du site mis à jour.
+
+09/12/2026 : A21001A (habilitation électrique BF-HF, travaux en fouilles, initiale, 11/12/2026) ajoutée : site apprenant, livret de formation apprenant (14 pages, 1.7 Mo) et livret du site (13 pages, 2.7 Mo). Mode animation et espace formateur chiffrés, hors livrets. Registre CSV et empreintes SHA-256 ajoutés.
