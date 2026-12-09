@@ -50,3 +50,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 09/12/2026 : alignement sur GESCoF (« Mes Sessions » lu le 09/12) et le planning des interventions : A260IMA retirée de la page et du registre (session annulée par Consul Team le 04/12 ; ses PDF restent dans pdf/a260ima, non liés) ; 270297A (9-10/03/2027), A27065A (9-10/06/2027) et A2705ZA (14-15/09/2027, dates corrigées par Consul Team le 09/12) ajoutées en « supports en préparation » ; dates et intitulés des autres sessions à venir vérifiés (A21001A, A260E2A, A260H4A, A2703AA). A260IVA et A260IWA sont soldées dans GESCoF.
 
 09/12/2026 (soir) : A21001A, seconde édition des deux livrets : évaluation des risques, déclarations après accident, revue d'accidents et cas chantier (livret de formation 23 pages, 3.8 Mo ; livret du site 22 pages, 4.9 Mo). Registre mis à jour (SHA-256).
+
+09/12/2026 (soir, 2) : A21001A, livrets mis à jour : cadre réglementaire 2024-2026 (décret 2024-552, arrêtés du 5/07/2024 et du 24/11/2026), ripage < 0,1 m, équivalence AIPR. Registre mis à jour (SHA-256).
