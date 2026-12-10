@@ -52,3 +52,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 09/12/2026 (soir) : A21001A, seconde édition des deux livrets : évaluation des risques, déclarations après accident, revue d'accidents et cas chantier (livret de formation 23 pages, 3.8 Mo ; livret du site 22 pages, 4.9 Mo). Registre mis à jour (SHA-256).
 
 09/12/2026 (soir, 2) : A21001A, livrets mis à jour : cadre réglementaire 2024-2026 (décret 2024-552, arrêtés du 5/07/2024 et du 24/11/2026), ripage < 0,1 m, équivalence AIPR. Registre mis à jour (SHA-256).
+
+10/12/2026 : A21001A, livrets v4 : ajout B0, H0 et H0V (séquence 9, mises en situation MS7-MS8) et pratique simulée sans tranchée (fouille simulée en six étapes). Livret de formation 26 pages, 4.0 Mo ; livret du site 24 pages, 5.5 Mo. Registre mis à jour (SHA-256).
