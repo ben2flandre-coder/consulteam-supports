@@ -58,3 +58,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 16/12/2026 : A260IMA, livret de formation régénéré (38 pages, 4.0 Mo) : légendes et schémas sans codes internes, extrait de la nouvelle évaluation (75 questions tirées dans une banque de 120). Livret du site non régénéré. PDF toujours non liés (session annulée le 04/12).
 
 16/12/2026 : A260H4A : livrets régénérés (codes internes retirés, évaluation 75 questions tirées au hasard, outil « Équilibrer les phases d’un tableau » ajouté) : livret de formation 36 pages (3,8 Mo, annexes secours et parcours reprises), livret du site 66 pages (7,4 Mo, nouvelle section équilibrage). Registre CSV mis à jour.
+
+16/12/2026 : A260H4A : chantiers CIRCET ajoutés (poteaux communs BT/HTA, nacelle, chambre de tirage, local technique, abonné ; schémas vectoriels) et affiches « agroalimentaire » corrigées : livret de formation 39 pages (4,0 Mo, section 6 « Sur vos chantiers CIRCET »), livret du site 68 pages (7,5 Mo). Registre CSV mis à jour.
