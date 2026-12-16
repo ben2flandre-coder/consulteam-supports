@@ -54,3 +54,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 09/12/2026 (soir, 2) : A21001A, livrets mis à jour : cadre réglementaire 2024-2026 (décret 2024-552, arrêtés du 5/07/2024 et du 24/11/2026), ripage < 0,1 m, équivalence AIPR. Registre mis à jour (SHA-256).
 
 10/12/2026 : A21001A, livrets v4 : ajout B0, H0 et H0V (séquence 9, mises en situation MS7-MS8) et pratique simulée sans tranchée (fouille simulée en six étapes). Livret de formation 26 pages, 4.0 Mo ; livret du site 24 pages, 5.5 Mo. Registre mis à jour (SHA-256).
+
+16/12/2026 : A260IMA, livret de formation régénéré (38 pages, 4.0 Mo) : légendes et schémas sans codes internes, extrait de la nouvelle évaluation (75 questions tirées dans une banque de 120). Livret du site non régénéré. PDF toujours non liés (session annulée le 04/12).
