@@ -56,3 +56,5 @@ Aucune donnée nominative. Espaces formateur non liés.
 10/12/2026 : A21001A, livrets v4 : ajout B0, H0 et H0V (séquence 9, mises en situation MS7-MS8) et pratique simulée sans tranchée (fouille simulée en six étapes). Livret de formation 26 pages, 4.0 Mo ; livret du site 24 pages, 5.5 Mo. Registre mis à jour (SHA-256).
 
 16/12/2026 : A260IMA, livret de formation régénéré (38 pages, 4.0 Mo) : légendes et schémas sans codes internes, extrait de la nouvelle évaluation (75 questions tirées dans une banque de 120). Livret du site non régénéré. PDF toujours non liés (session annulée le 04/12).
+
+16/12/2026 : A260H4A : livrets régénérés (codes internes retirés, évaluation 75 questions tirées au hasard, outil « Équilibrer les phases d’un tableau » ajouté) : livret de formation 36 pages (3,8 Mo, annexes secours et parcours reprises), livret du site 66 pages (7,4 Mo, nouvelle section équilibrage). Registre CSV mis à jour.
